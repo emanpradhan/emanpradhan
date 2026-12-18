@@ -1,4 +1,4 @@
-# Hey, I'm Emon Pradhan 👋
+# Hey, I'm Eman Pradhan 👋
 
 ### Aspiring Developer | Tech Enthusiast | Lifelong Learner
 
